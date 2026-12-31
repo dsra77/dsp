@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
   "id": "f5twostate",
-  "version": "1.3.3+26.4.1",
+  "version": "1.3.4+26.4.1",
   "name": "Disable Second Person (DSP)",
   "description": "Makes F5 switch only between first person and third person (back). Skips the front-facing third-person view.",
   "authors": [
     "shengra77"
   ],
   "license": "MIT",
+  "icon": "assets/f5twostate/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [

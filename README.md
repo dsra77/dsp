@@ -15,7 +15,7 @@ The front-facing "second person" view is skipped, both in singleplayer and on se
 ## Versions
 
 - **Horizon (26.4.1, WebAssembly `.hmod`)** — in [`horizon/`](horizon/), version `1.0.2`, built against Horizon build `66610a21ef0f07dd79a9c333f58d96a10c3b4186` with Rust 1.99.1. Download `dsp-1.0.2.hmod` from the Releases page and drop it into `horizon-mods/`, then enable `mod.f5_two_state:true` in `horizon-mods.txt` (or turn it on in the launcher's Mods page).
-- **Fabric (26.4.1, Java)** — in [`fabric/`](fabric/), version `1.3.3`. Includes a Mod Menu toggle ("Disable Second Person (DSP): ON/OFF"); the setting is saved in `config/f5twostate.properties`.
+- **Fabric (26.4.1, Java)** — in [`fabric/`](fabric/), version `1.3.4`. Includes a Mod Menu toggle ("Disable Second Person (DSP): ON/OFF"); the setting is saved in `config/f5twostate.properties`.
 
 ## How it works
 
