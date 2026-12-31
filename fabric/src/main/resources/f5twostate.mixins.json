@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.dengsra.f5twostate.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "PerspectiveMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

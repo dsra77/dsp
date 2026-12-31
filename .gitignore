@@ -1,0 +1,7 @@
+target/
+.horizon/
+mod.wasm
+*.class
+build/
+*.jar
+*.hmod

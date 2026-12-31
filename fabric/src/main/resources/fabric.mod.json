@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "f5twostate",
+  "version": "1.3.3+26.4.1",
+  "name": "Disable Second Person (DSP)",
+  "description": "Makes F5 switch only between first person and third person (back). Skips the front-facing third-person view.",
+  "authors": [
+    "shengra77"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.dengsra.f5twostate.F5TwoStateClient"
+    ],
+    "modmenu": [
+      "com.dengsra.f5twostate.modmenu.F5ModMenu"
+    ]
+  },
+  "mixins": [
+    "f5twostate.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.4.0 <26.5.0"
+  },
+  "suggests": {
+    "modmenu": ">=22.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+id = "f5_two_state"
+name = "Disable Second Person (DSP)"
+version = "1.0.2"
+description = "Disables the second-person (front-facing third-person) view: F5 switches only between first person and third person (back)."
+authors = ["shengra77"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "94aff4b1805af717a7c91a8e8caa780c5c78829928d13fd62beb2dfa24f1d6808f33e170f555e0b17d11b3b03a0379face3d8a9d0189bf773b6f6e5d2fb3c752"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

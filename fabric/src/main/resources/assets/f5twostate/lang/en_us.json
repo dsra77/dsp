@@ -1,0 +1,5 @@
+{
+  "f5twostate.config.title": "Disable Second Person (DSP)",
+  "f5twostate.config.enabled.on": "Two-state F5: ON",
+  "f5twostate.config.enabled.off": "Two-state F5: OFF"
+}
